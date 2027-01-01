@@ -1,0 +1,15 @@
+[
+    {
+        "DisplayName": "Specific Build Download URL",
+        "Category": "Updates",
+        "Subcategory": "Server Updates:build:-1",
+        "Description": "Leave empty to install the build currently offered on the [Cfx.re server download page](https://docs.fivem.net/docs/server-download/?platform=enhanced). To pin a build, set its full download URL (cfx-server_win_x64.zip on Windows, cfx-server_linux_x64.tar.xz on Linux). Update the server after changing this setting",
+        "Keywords": "server,build,artifact,specific,version,url",
+        "FieldName": "SpecificBuildVersionURL",
+        "InputType": "url",
+        "ParamFieldName": "SpecificBuildVersionURL",
+        "DefaultValue": "",
+        "Placeholder": "https://cfx-downloads.akamaized.net/prod/.../cfx-server_linux_x64.tar.xz",
+        "EnumValues": {}
+    }
+]
