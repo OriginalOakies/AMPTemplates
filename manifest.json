@@ -1,9 +1,9 @@
 {
-	"id": "ec280171-c67b-4cf8-923f-dc27fea91ee1",
-	"authors": ["CubeCoders Limited", "AMP Community"],
-	"origin": "https://github.com/CubeCoders/AMPTemplates.git",
-	"url": "https://github.com/CubeCoders/AMPTemplates",
+	"id": "6c241384-ed3a-4303-867a-f7aa83652c7a",
+	"authors": ["OriginalOakies"],
+	"origin": "https://github.com/OriginalOakies/AMPTemplates.git",
+	"url": "https://github.com/OriginalOakies/AMPTemplates/tree/amp",
 	"imagefile": "",
-	"prefix": "",
+	"prefix": "Oakies",
 	"repotype": "AppTemplates"
 }
